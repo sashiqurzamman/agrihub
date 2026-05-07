@@ -1,0 +1,31 @@
+.hero{
+    height:443px;
+    background:url('./src/bg-img/bg-hero.jpg') center/cover;
+}
+
+.card{
+    transition:0.3s;
+}
+.card:hover{
+    transform:scale(1.05);
+}
+.feature-card {
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.icon-box {
+    width: 70px;
+    height: 70px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 30px;
+}
